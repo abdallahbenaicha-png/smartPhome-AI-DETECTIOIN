@@ -1,1 +1,1 @@
-# smartPhome-AI-DETECTIOIN
+smartphone-ai-detection
